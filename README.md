@@ -45,11 +45,7 @@ class Ivan:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,linux,git&perline=7" alt="Python stack"/>
-<br/><br/>
-<sub>Also comfortable with</sub>
-<br/>
-<img src="https://skillicons.dev/icons?i=js,react,nodejs,java,flutter&perline=5" height="40" alt="Other tools"/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,linux,git" alt="Python, FastAPI, PostgreSQL, Redis, Docker, Linux, Git"/>
 
 </div>
 
