@@ -3,10 +3,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:6366f1,100:a855f7&height=220&section=header&text=Ivan%20Kanevskiy&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Python%20Software%20Engineer&descAlignY=58&descSize=22" width="100%"/>
 
-<a href="https://github.com/digitalvanhess">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=A855F7&center=true&vCenter=true&width=640&lines=Python+Software+Engineer+%F0%9F%90%8D;Backend+%C2%B7+APIs+%C2%B7+AI+agents;FastAPI+%C2%B7+SQLAlchemy+%C2%B7+PostgreSQL;Based+in+Kazakhstan+%F0%9F%87%B0%F0%9F%87%BF" alt="Typing SVG"/>
-</a>
-
 </div>
 
 <!-- ═══════════════════════════  ABOUT  ═══════════════════════════ -->
