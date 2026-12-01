@@ -10,7 +10,7 @@
 ## 👨‍💻 About me
 
 <div align="center">
-  <img src="assets/terminal.svg" alt="Terminal: whoami → Ivan Kanevskiy, Python Software Engineer. Focus: FastAPI & SQLAlchemy backends, LLM agents with tool use, PostgreSQL, Redis, Docker, Linux. Currently building SQULLION." width="100%"/>
+  <img src="assets/terminal.svg" alt="Terminal: pip install ivan → Python backend engineer from Kazakhstan. Builds fast APIs and LLM agents that do real work. Simple is better than complex." width="100%"/>
 </div>
 
 <!-- ═══════════════════════════  STACK  ═══════════════════════════ -->
