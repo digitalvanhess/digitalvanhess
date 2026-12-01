@@ -5,15 +5,6 @@
 
 </div>
 
-<!-- ═══════════════════════════  ABOUT  ═══════════════════════════ -->
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg"/>
-  <img src="assets/flow-light.svg" alt="I build the part of the app you never see. Python backend engineer from Kazakhstan: requests flow from clients through FastAPI to Redis, PostgreSQL and LLM agents." width="100%"/>
-</picture>
-</div>
-
 <!-- ═══════════════════════════  STACK  ═══════════════════════════ -->
 
 ## 🛠 Tech stack
