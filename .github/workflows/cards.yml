@@ -1,4 +1,4 @@
-name: Update profile cards
+name: Update contribution snake
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [scripts/**, .github/workflows/**]
+    paths: [.github/workflows/**]
 
 permissions:
   contents: write
@@ -16,13 +16,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Generate stats, languages and activity cards
-        run: python3 scripts/generate_cards.py
-        env:
-          # Optional: add a classic PAT (read:user, repo) as METRICS_TOKEN to include private-repo activity
-          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
-          GH_LOGIN: ${{ github.repository_owner }}
 
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3
@@ -37,5 +30,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets
-          git diff --cached --quiet || git commit -m "chore: refresh profile cards"
+          git diff --cached --quiet || git commit -m "chore: refresh contribution snake"
           git push
