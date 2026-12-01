@@ -103,14 +103,14 @@ const ivan = {
 </td>
 <td width="50%" valign="top">
 
-### 💸 [Stipa](https://github.com/digitalvanhess/IOS-Final)
+### 💸 [Stipa](https://github.com/digitalvanhess/flutter-mobile-dev/tree/main/06-ios-final-stipa)
 **Student stipend tracker.** It answers one question: *"How much can I spend today?"* It splits the money left by the days until the next stipend and shows today's limit as a ring.
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000?style=flat-square&logo=apple&logoColor=white)
 
-📂 [**Source**](https://github.com/digitalvanhess/IOS-Final)
+📂 [**Source**](https://github.com/digitalvanhess/flutter-mobile-dev/tree/main/06-ios-final-stipa)
 
 </td>
 </tr>
@@ -154,7 +154,7 @@ const ivan = {
 | Repository | What's inside |
 |---|---|
 | ☕ [**narxoz-design-patterns**](https://github.com/digitalvanhess/narxoz-design-patterns) | 20 GoF design patterns through an RPG world: 11 assignments, from Factory Method to Mediator |
-| 📱 [**flutter-mobile-dev**](https://github.com/digitalvanhess/flutter-mobile-dev) | Dart fundamentals → Flutter apps: ATM simulator, e-commerce and registration labs |
+| 📱 [**flutter-mobile-dev**](https://github.com/digitalvanhess/flutter-mobile-dev) | Dart fundamentals → Flutter apps: 5 labs + the Stipa capstone |
 
 <!-- ═══════════════════════════  STATS  ═══════════════════════════ -->
 
