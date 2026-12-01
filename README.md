@@ -10,7 +10,10 @@
 ## 👨‍💻 About me
 
 <div align="center">
-  <img src="assets/terminal.svg" alt="Terminal: pip install ivan → Python backend engineer from Kazakhstan. Builds fast APIs and LLM agents that do real work. Simple is better than complex." width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg"/>
+  <img src="assets/flow-light.svg" alt="I build the part of the app you never see. Python backend engineer from Kazakhstan: requests flow from clients through FastAPI to Redis, PostgreSQL and LLM agents." width="100%"/>
+</picture>
 </div>
 
 <!-- ═══════════════════════════  STACK  ═══════════════════════════ -->
