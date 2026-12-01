@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:6366f1,100:a855f7&height=220&section=header&text=Ivan%20Kanevskiy&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=42" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:6366f1,100:a855f7&height=220&section=header&text=Python%20Software%20Engineer&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=42" width="100%"/>
 
 </div>
 
