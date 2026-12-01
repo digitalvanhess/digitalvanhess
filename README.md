@@ -1,15 +1,14 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:6366f1,100:a855f7&height=220&section=header&text=Ivan%20Kanevskiy&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Software%20Engineer&descAlignY=58&descSize=22" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:6366f1,100:a855f7&height=220&section=header&text=Ivan%20Kanevskiy&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Python%20Software%20Engineer&descAlignY=58&descSize=22" width="100%"/>
 
 <a href="https://github.com/digitalvanhess">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=A855F7&center=true&vCenter=true&width=640&lines=Software+Engineer+from+Kazakhstan+%F0%9F%87%B0%F0%9F%87%BF;Full-stack+%C2%B7+Mobile+%C2%B7+AI+agents;Building+SQULLION+%E2%80%94+B2B+HoReCa+marketplace;React+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+Flutter" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=A855F7&center=true&vCenter=true&width=640&lines=Python+Software+Engineer+%F0%9F%90%8D;Backend+%C2%B7+APIs+%C2%B7+AI+agents;FastAPI+%C2%B7+SQLAlchemy+%C2%B7+PostgreSQL;Based+in+Kazakhstan+%F0%9F%87%B0%F0%9F%87%BF" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<a href="https://github.com/digitalvanhess?tab=followers"><img src="https://img.shields.io/github/followers/digitalvanhess?label=Followers&style=for-the-badge&color=6366f1&labelColor=0d1117&logo=github" alt="Followers"/></a>
 <img src="https://komarev.com/ghpvc/?username=digitalvanhess&label=Profile%20views&style=for-the-badge&color=a855f7&labelColor=0d1117" alt="Profile views"/>
 <a href="https://squllion.vercel.app"><img src="https://img.shields.io/badge/Now_building-SQULLION-22d3ee?style=for-the-badge&labelColor=0d1117" alt="Now building SQULLION"/></a>
 
@@ -21,19 +20,21 @@
 
 <img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding"/>
 
-```ts
-const ivan = {
-  role:      "Software Engineer",
-  location:  "Kazakhstan 🇰🇿",
-  building:  ["SQULLION — B2B marketplace for HoReCa equipment"],
-  stack: {
-    frontend: ["React", "Vite", "Tailwind"],
-    backend:  ["Node.js", "Express", "FastAPI", "Prisma", "PostgreSQL", "Redis"],
-    mobile:   ["Flutter", "Dart"],
-    ai:       ["LLM agents", "Claude API", "tool use"],
-  },
-  loves:     ["shipping products", "hackathons", "clean architecture"],
-};
+```python
+class Ivan:
+    role = "Python Software Engineer"
+    location = "Kazakhstan 🇰🇿"
+    building = "SQULLION — B2B marketplace for HoReCa equipment"
+
+    stack = {
+        "core":    ["Python", "FastAPI", "SQLAlchemy", "Alembic"],
+        "data":    ["PostgreSQL", "Redis"],
+        "ai":      ["LLM agents", "Claude API", "tool use"],
+        "devops":  ["Docker", "Git", "Linux"],
+    }
+
+    def __str__(self):
+        return "Writing clean Python that ships 🐍"
 ```
 
 <br clear="right"/>
@@ -44,11 +45,11 @@ const ivan = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,vite,tailwind,html,css&perline=7" alt="Frontend"/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,linux,git&perline=7" alt="Python stack"/>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,java,dart,flutter&perline=7" alt="Backend & mobile"/>
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=postgres,prisma,redis,supabase,docker,git,vercel&perline=7" alt="Data & infrastructure"/>
+<sub>Also comfortable with</sub>
+<br/>
+<img src="https://skillicons.dev/icons?i=js,react,nodejs,java,flutter&perline=5" height="40" alt="Other tools"/>
 
 </div>
 
@@ -57,36 +58,6 @@ const ivan = {
 ## 🚀 Featured projects
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🍽 [SQULLION](https://squllion.vercel.app)
-**B2B procurement platform for HoReCa equipment.** Catalog, search, cart, comparison, orders and auth for restaurant businesses.
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Express](https://img.shields.io/badge/Express-000?style=flat-square&logo=express)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-🌐 [**Live demo**](https://squllion.vercel.app) · 🔒 private repo · 👥 team
-
-</td>
-<td width="50%" valign="top">
-
-### 📦 [LeanStock](https://github.com/digitalvanhess/LeanStock)
-**Production-grade inventory management** for a multi-location sneaker retail chain, with background jobs, email alerts and Swagger docs.
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-e34c26?style=flat-square)
-
-📂 [**Source**](https://github.com/digitalvanhess/LeanStock)
-
-</td>
-</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -103,6 +74,22 @@ const ivan = {
 </td>
 <td width="50%" valign="top">
 
+### 🍽 [SQULLION](https://squllion.vercel.app)
+**B2B procurement platform for HoReCa equipment.** Catalog, search, cart, comparison, orders and auth for restaurant businesses.
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Express](https://img.shields.io/badge/Express-000?style=flat-square&logo=express)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+🌐 [**Live demo**](https://squllion.vercel.app) · 🔒 private repo · 👥 team
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 💸 [Stipa](https://github.com/digitalvanhess/flutter-mobile-dev/tree/main/06-ios-final-stipa)
 **Student stipend tracker.** It answers one question: *"How much can I spend today?"* It splits the money left by the days until the next stipend and shows today's limit as a ring.
 
@@ -111,6 +98,20 @@ const ivan = {
 ![iOS](https://img.shields.io/badge/iOS-000?style=flat-square&logo=apple&logoColor=white)
 
 📂 [**Source**](https://github.com/digitalvanhess/flutter-mobile-dev/tree/main/06-ios-final-stipa)
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 [LeanStock](https://github.com/digitalvanhess/LeanStock)
+**Production-grade inventory management** for a multi-location sneaker retail chain, with background jobs, email alerts and Swagger docs.
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-e34c26?style=flat-square)
+
+📂 [**Source**](https://github.com/digitalvanhess/LeanStock)
 
 </td>
 </tr>
